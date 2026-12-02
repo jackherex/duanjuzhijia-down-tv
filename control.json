@@ -1,0 +1,13 @@
+{
+  "force": false,
+  "minVersion": "",
+  "notice": "",
+  "closed": true,
+  "closedMessage": "短剧之家已停止维护并关闭服务，感谢大家一直以来的支持。",
+  "announcement": {
+    "enabled": true,
+    "popup": true,
+    "title": "停止维护公告",
+    "body": "短剧之家已停止维护并关闭服务，感谢大家一直以来的支持。"
+  }
+}
